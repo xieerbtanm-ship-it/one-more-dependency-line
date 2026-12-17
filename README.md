@@ -1,7 +1,8 @@
 # One More Dependency Line
 
-[![make.fun bounty](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7)
-[![make.fun repo](https://make.fun/badge/repo/xieerbtanm-ship-it/one-more-dependency-line.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7)
+[![make.fun](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7)
+[![rank](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7/xieerbtanm-ship-it/one-more-dependency-line/rank.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7)
+[![reward](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7/xieerbtanm-ship-it/one-more-dependency-line/reward.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7)
 
 A tiny Python program that writes one funny line (at most 200
 characters): the excuse an AI agent gives for why it needs just one
