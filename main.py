@@ -24,6 +24,10 @@ def write_entry(output_path: Path = DEFAULT_OUTPUT) -> Path:
     """
     if not ENTRY_LINE.strip():
         raise ValueError("Entry line must not be empty.")
+    if ENTRY_LINE != ENTRY_LINE.strip():
+        raise ValueError("Entry line must not have surrounding whitespace.")
+    if ENTRY_LINE[-1] not in ".!?":
+        raise ValueError("Entry line must end with sentence punctuation.")
     if len(ENTRY_LINE) > MAX_LENGTH:
         raise ValueError(
             f"Entry line is {len(ENTRY_LINE)} characters; "
